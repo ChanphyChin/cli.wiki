@@ -124,4 +124,14 @@ program
 1. 模板来源可以是来自你`cli`里面的某个文件夹，或者是其他远程仓库的地址，如果是远程地址那么得用`download-git-repo`发起请求，或者`shelljs`进行命令行克隆操作
 2. 通过配置，需要在用户本地新建文件夹，删除文件夹等操作，需要查询`nodejs`对应的`api`
 3. [移步相对完整示例源码](https://github.com/ChanphyChin/cli)
-* 将包发布的`npm`
+* 本地调试
+在cli文件夹执行
+```shell
+$ npm link
+```
+那么在全局就可以使用`common-cli-frontend`命令了
+最后调试完再
+```shell
+$ npm unlink
+```
+* 发布包到`npm`

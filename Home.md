@@ -16,17 +16,17 @@
 
 ### 操作步骤
 * 明确`cli`需求
-  1. 希望通过`common-cli-frontend create [option] <projectName>`指令生成模板
+  1. 希望通过`common-frontend-builder create [option] <projectName>`指令生成模板
   2. 根据用户选择的模板类型，下载对应的模板到指定的文件夹内
 * 新建文件夹并且使用`npm init`初始化
 ```shell
-$ mkdir common-cli-frontend && cd common-cli-frontend
+$ mkdir common-frontend-builder && cd common-frontend-builder
 $ npm init
 ```  
 * 修改`package.json`，确定指令入口文件
 ```json
   {
-    "name": "common-cli-frontend",
+    "name": "common-frontend-builder",
     "version": "1.0.0",
     "description": "common cli test",
     "bin": "./bin/cli.js", // 确定命令执行入口文件
@@ -129,7 +129,7 @@ program
 ```shell
 $ npm link
 ```
-那么在全局就可以使用`common-cli-frontend`命令了
+那么在全局就可以使用`common-frontend-builder`命令了
 最后调试完再
 ```shell
 $ npm unlink
